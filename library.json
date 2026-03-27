@@ -1,0 +1,18 @@
+{
+    "name": "Sitron_Labs_ST7789_Arduino_Library",
+    "version": "0.1.0",
+    "description": "Arduino library for TFT displays based on the Sitronix ST7789 controller.",
+    "keywords": "sitron labs,sitron,labs,arduino,library,display,tft,spi,st7789,controller",
+    "repository": {
+        "type": "git",
+        "url": "https:\/\/github.com\/sitronlabs\/SitronLabs_Sitronix_ST7789_Arduino_Library.git"
+    },
+    "frameworks": "arduino",
+    "platforms": "*",
+    "dependencies": {
+        "adafruit\/Adafruit GFX Library": "^1.11.9"
+    },
+    "build": {
+        "includeDir": "src"
+    }
+}
